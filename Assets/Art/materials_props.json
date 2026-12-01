@@ -1,0 +1,183 @@
+{
+ "materials": [
+  {
+   "name": "Chandelier_03_glass",
+   "set": "",
+   "tint": [
+    0.9,
+    0.8,
+    0.55
+   ],
+   "metallic": 0,
+   "smoothMax": 0.9,
+   "emissive": [
+    6.0,
+    3.2,
+    0.9
+   ]
+  },
+  {
+   "name": "lantern_chandelier_01_glass",
+   "set": "",
+   "tint": [
+    0.9,
+    0.75,
+    0.5
+   ],
+   "metallic": 0,
+   "smoothMax": 0.9,
+   "emissive": [
+    5.0,
+    2.6,
+    0.7
+   ]
+  },
+  {
+   "name": "wooden_lantern_01_glass",
+   "set": "",
+   "tint": [
+    0.9,
+    0.75,
+    0.5
+   ],
+   "metallic": 0,
+   "smoothMax": 0.9,
+   "emissive": [
+    5.0,
+    2.6,
+    0.7
+   ]
+  },
+  {
+   "name": "brass_candleholders_flame",
+   "set": "",
+   "tint": [
+    1,
+    0.8,
+    0.4
+   ],
+   "metallic": 0,
+   "emissive": [
+    18.0,
+    9.0,
+    2.0
+   ]
+  },
+  {
+   "name": "fern_02",
+   "set": "fern_02",
+   "alphaClip": 0.4,
+   "doubleSided": true,
+   "wind": true,
+   "windHeight": 0.5,
+   "windAmount": 0.5,
+   "windFlutter": 0.02
+  },
+  {
+   "name": "shrub_03",
+   "set": "shrub_03",
+   "alphaClip": 0.4,
+   "doubleSided": true,
+   "wind": true,
+   "windHeight": 0.5,
+   "windAmount": 0.4,
+   "windFlutter": 0.02
+  },
+  {
+   "name": "shrub_04",
+   "set": "shrub_04",
+   "alphaClip": 0.4,
+   "doubleSided": true,
+   "wind": true,
+   "windHeight": 0.4,
+   "windAmount": 0.4,
+   "windFlutter": 0.02
+  },
+  {
+   "name": "nettle_plant",
+   "set": "nettle_plant",
+   "alphaClip": 0.4,
+   "doubleSided": true,
+   "wind": true,
+   "windHeight": 1.0,
+   "windAmount": 0.6,
+   "windFlutter": 0.03
+  },
+  {
+   "name": "weed_plant_02",
+   "set": "weed_plant_02",
+   "alphaClip": 0.4,
+   "doubleSided": true,
+   "wind": true,
+   "windHeight": 0.3,
+   "windAmount": 0.4,
+   "windFlutter": 0.02
+  },
+  {
+   "name": "boulder_03",
+   "set": "namaqualand_boulder_03"
+  },
+  {
+   "name": "boulder_04",
+   "set": "namaqualand_boulder_04"
+  },
+  {
+   "name": "Chandelier_03_glass.001",
+   "set": "",
+   "tint": [
+    0.9,
+    0.8,
+    0.55
+   ],
+   "metallic": 0,
+   "smoothMax": 0.9,
+   "emissive": [
+    6.0,
+    3.2,
+    0.9
+   ]
+  },
+  {
+   "name": "lantern_chandelier_01_lamp",
+   "set": "",
+   "tint": [
+    0.9,
+    0.75,
+    0.5
+   ],
+   "metallic": 0,
+   "smoothMax": 0.9,
+   "emissive": [
+    5.0,
+    2.6,
+    0.7
+   ]
+  },
+  {
+   "name": "lantern_chandelier_glass_01",
+   "set": "",
+   "tint": [
+    0.9,
+    0.75,
+    0.5
+   ],
+   "metallic": 0,
+   "smoothMax": 0.9,
+   "emissive": [
+    5.0,
+    2.6,
+    0.7
+   ]
+  },
+  {
+   "name": "No Name",
+   "set": "",
+   "tint": [
+    0.3,
+    0.3,
+    0.3
+   ],
+   "metallic": 0
+  }
+ ]
+}

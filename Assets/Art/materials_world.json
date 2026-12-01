@@ -1,0 +1,76 @@
+{
+ "materials": [
+  {
+   "name": "Env_Grass",
+   "set": "gen_grass",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "metallic": 0,
+   "smoothMax": 0.3,
+   "doubleSided": true,
+   "wind": true,
+   "windHeight": 0.5,
+   "windAmount": 0.55,
+   "windFlutter": 0.01,
+   "size": 1.0,
+   "normalMode": 2
+  },
+  {
+   "name": "Env_LeavesRust",
+   "set": "gen_leaves_rust",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "metallic": 0,
+   "doubleSided": true,
+   "alphaClip": 0.42,
+   "wind": true,
+   "windBase": 2.0,
+   "windHeight": 10.0,
+   "windAmount": 0.9,
+   "windFlutter": 0.12,
+   "size": 1.0,
+   "normalMode": 2
+  },
+  {
+   "name": "Env_LeavesGold",
+   "set": "gen_leaves_gold",
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "metallic": 0,
+   "doubleSided": true,
+   "alphaClip": 0.42,
+   "wind": true,
+   "windBase": 2.0,
+   "windHeight": 8.0,
+   "windAmount": 0.9,
+   "windFlutter": 0.12,
+   "size": 1.0,
+   "normalMode": 2
+  },
+  {
+   "name": "Fx_Coals",
+   "set": "",
+   "tint": [
+    0.12,
+    0.04,
+    0.02
+   ],
+   "metallic": 0,
+   "smoothMax": 0.2,
+   "emissive": [
+    9.0,
+    2.2,
+    0.3
+   ]
+  }
+ ]
+}

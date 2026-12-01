@@ -1,0 +1,10 @@
+{"materials":[
+{"name":"Horse_Coat","set":"gen_coat_bay","tint":[1,1,1],"metallic":0,"smoothMin":0.2,"smoothMax":0.75,"size":0.5},
+{"name":"Horse_CoatDark","set":"gen_coat_bay","tint":[0.22,0.2,0.2],"metallic":0,"smoothMin":0.2,"smoothMax":0.7,"size":0.5},
+{"name":"Horse_Cloth","set":"poly_wool_herringbone","tint":[0.30,0.07,0.06],"metallic":0,"size":0.4},
+{"name":"Horse_Leather","set":"leather_red_02","tint":[0.5,0.38,0.3],"metallic":0,"size":0.5},
+{"name":"Horse_Iron","set":"gen_darksteel","tint":[1.6,1.6,1.6],"smoothMin":0.2,"smoothMax":0.7,"size":0.3},
+{"name":"Horse_Eye","set":"","tint":[0.01,0.008,0.006],"metallic":0,"smoothMax":0.92},
+{"name":"Horse_Tail","set":"gen_fur","tint":[0.16,0.12,0.1],"metallic":0,"normalScale":1.5,"size":0.25},
+{"name":"Horse_Mane","set":"gen_hair_dark","tint":[1,1,1],"metallic":0,"doubleSided":true,"alphaClip":0.35,"size":1.0}
+]}
