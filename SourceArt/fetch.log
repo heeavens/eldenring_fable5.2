@@ -1,0 +1,79 @@
+tex stone_brick_wall_001
+tex castle_wall_slates
+tex monastery_stone_floor
+tex rock_wall_08
+tex cobblestone_floor_08
+tex medieval_blocks_03
+tex stone_tiles
+tex dark_wooden_planks
+tex medieval_wood
+tex weathered_brown_planks
+tex mossy_cobblestone
+tex wood_planks_dirt
+tex roof_slates_03
+tex forrest_ground_01
+tex forest_leaves_02
+tex sparse_grass
+tex rocky_trail
+tex rock_face
+tex mud_forest
+tex mossy_rock
+tex metal_plate_02
+tex lichen_rock
+tex leather_red_02
+tex brown_leather
+tex rough_linen
+tex poly_wool_herringbone
+tex hessian_230
+tex velour_velvet
+tex pine_bark
+tex aerial_grass_rock
+tex bark_willow
+model large_castle_door ['large_castle_door']
+model GothicCabinet_01 ['GothicCabinet_01']
+model large_iron_gate ['large_iron_gate']
+model gothic_statue ['gothic_statue']
+model rock_moss_set_01 ['rock_moss_set_01']
+model boulder_01 ['boulder_01']
+model rock_moss_set_02 ['rock_moss_set_02']
+model rock_face_02 ['rock_face_02']
+model namaqualand_boulder_03 ['namaqualand_boulder_03']
+model rock_face_01 ['rock_face_01']
+model namaqualand_cliff_01 ['namaqualand_cliff_01']
+model namaqualand_boulder_04 ['namaqualand_boulder_04']
+model mountainside ['mountainside']
+model dead_tree_trunk ['dead_tree_trunk']
+model WoodenTable_01 ['WoodenTable_01']
+model stone_fire_pit ['stone_fire_pit']
+model wooden_table_02 ['wooden_table_02']
+model tree_stump_01 ['tree_stump_01']
+model treasure_chest ['treasure_chest']
+model Barrel_01 ['Barrel_01_explosive']
+model wine_barrel_01 ['wine_barrel_01']
+model Chandelier_03 ['Chandelier_03']
+model wooden_crate_01 ['wooden_crate_01']
+model wooden_crate_02 ['wooden_crate_02']
+model wooden_bucket_01 ['wooden_bucket_01']
+model Lantern_01 ['Lantern_01_brass']
+model WoodenChair_01 ['WoodenChair_01']
+model wooden_lantern_01 ['wooden_lantern_01', 'wooden_lantern_01_glass']
+model lantern_chandelier_01 ['lantern_chandelier_01_glass', 'lantern_chandelier_01']
+model wooden_candlestick ['wooden_candlestick']
+model wooden_stool_01 ['wooden_stool_01']
+model marble_bust_01 ['marble_bust_01']
+model ceramic_vase_01 ['ceramic_vase_01']
+model jug_01 ['jug_01']
+model fern_02 ['fern_02']
+model antique_estoc ['antique_estoc']
+model dry_branches_medium_01 ['dry_branches_medium_01']
+model kite_shield ['kite_shield_body', 'kite_shield_clamps_trim']
+model brass_candleholders ['brass_candleholders_03', 'brass_candleholders_flame', 'brass_candleholders_candles', 'brass_candleholders_02', 'brass_candleholders_01']
+model brass_goblets ['brass_goblet_03', 'brass_goblet_01', 'brass_goblet_02']
+model shrub_03 ['shrub_03']
+model shrub_04 ['shrub_04']
+model weed_plant_02 ['weed_plant_02']
+model nettle_plant ['nettle_plant']
+leaves jacaranda_tree ['diff', 'alpha', 'nor_gl', 'arm']
+leaves island_tree_02 ['diff', 'alpha', 'nor_gl', 'arm']
+leaves tree_small_02 ['diff', 'alpha', 'nor_gl', 'arm']
+DONE 87 sets
