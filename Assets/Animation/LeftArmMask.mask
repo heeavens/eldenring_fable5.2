@@ -1,0 +1,105 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!319 &31900000
+AvatarMask:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: LeftArmMask
+  m_Mask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000u
+  m_Elements:
+  - m_Path: 
+    m_Weight: 0
+  - m_Path: Armature
+    m_Weight: 0
+  - m_Path: Armature/Root
+    m_Weight: 0
+  - m_Path: Armature/Root/Hips
+    m_Weight: 0
+  - m_Path: Armature/Root/Hips/Spine
+    m_Weight: 0
+  - m_Path: Armature/Root/Hips/Spine/Chest
+    m_Weight: 0
+  - m_Path: Armature/Root/Hips/Spine/Chest/UpperChest
+    m_Weight: 0
+  - m_Path: Armature/Root/Hips/Spine/Chest/UpperChest/CapeL1
+    m_Weight: 0
+  - m_Path: Armature/Root/Hips/Spine/Chest/UpperChest/CapeL1/CapeL2
+    m_Weight: 0
+  - m_Path: Armature/Root/Hips/Spine/Chest/UpperChest/CapeL1/CapeL2/CapeL3
+    m_Weight: 0
+  - m_Path: Armature/Root/Hips/Spine/Chest/UpperChest/CapeL1/CapeL2/CapeL3/CapeL4
+    m_Weight: 0
+  - m_Path: Armature/Root/Hips/Spine/Chest/UpperChest/CapeM1
+    m_Weight: 0
+  - m_Path: Armature/Root/Hips/Spine/Chest/UpperChest/CapeM1/CapeM2
+    m_Weight: 0
+  - m_Path: Armature/Root/Hips/Spine/Chest/UpperChest/CapeM1/CapeM2/CapeM3
+    m_Weight: 0
+  - m_Path: Armature/Root/Hips/Spine/Chest/UpperChest/CapeM1/CapeM2/CapeM3/CapeM4
+    m_Weight: 0
+  - m_Path: Armature/Root/Hips/Spine/Chest/UpperChest/CapeR1
+    m_Weight: 0
+  - m_Path: Armature/Root/Hips/Spine/Chest/UpperChest/CapeR1/CapeR2
+    m_Weight: 0
+  - m_Path: Armature/Root/Hips/Spine/Chest/UpperChest/CapeR1/CapeR2/CapeR3
+    m_Weight: 0
+  - m_Path: Armature/Root/Hips/Spine/Chest/UpperChest/CapeR1/CapeR2/CapeR3/CapeR4
+    m_Weight: 0
+  - m_Path: Armature/Root/Hips/Spine/Chest/UpperChest/Neck
+    m_Weight: 0
+  - m_Path: Armature/Root/Hips/Spine/Chest/UpperChest/Neck/Head
+    m_Weight: 0
+  - m_Path: Armature/Root/Hips/Spine/Chest/UpperChest/Shoulder.L
+    m_Weight: 1
+  - m_Path: Armature/Root/Hips/Spine/Chest/UpperChest/Shoulder.L/UpperArm.L
+    m_Weight: 1
+  - m_Path: Armature/Root/Hips/Spine/Chest/UpperChest/Shoulder.L/UpperArm.L/LowerArm.L
+    m_Weight: 1
+  - m_Path: Armature/Root/Hips/Spine/Chest/UpperChest/Shoulder.L/UpperArm.L/LowerArm.L/Hand.L
+    m_Weight: 1
+  - m_Path: Armature/Root/Hips/Spine/Chest/UpperChest/Shoulder.L/UpperArm.L/LowerArm.L/Hand.L/Shield.L
+    m_Weight: 1
+  - m_Path: Armature/Root/Hips/Spine/Chest/UpperChest/Shoulder.R
+    m_Weight: 0
+  - m_Path: Armature/Root/Hips/Spine/Chest/UpperChest/Shoulder.R/UpperArm.R
+    m_Weight: 0
+  - m_Path: Armature/Root/Hips/Spine/Chest/UpperChest/Shoulder.R/UpperArm.R/LowerArm.R
+    m_Weight: 0
+  - m_Path: Armature/Root/Hips/Spine/Chest/UpperChest/Shoulder.R/UpperArm.R/LowerArm.R/Hand.R
+    m_Weight: 0
+  - m_Path: Armature/Root/Hips/Spine/Chest/UpperChest/Shoulder.R/UpperArm.R/LowerArm.R/Hand.R/Weapon.R
+    m_Weight: 0
+  - m_Path: Armature/Root/Hips/Spine/Chest/UpperChest/Shoulder.R/UpperArm.R/LowerArm.R/Hand.R/Weapon.R/GripAssist
+    m_Weight: 0
+  - m_Path: Armature/Root/Hips/TabB1
+    m_Weight: 0
+  - m_Path: Armature/Root/Hips/TabB1/TabB2
+    m_Weight: 0
+  - m_Path: Armature/Root/Hips/TabB1/TabB2/TabB3
+    m_Weight: 0
+  - m_Path: Armature/Root/Hips/TabF1
+    m_Weight: 0
+  - m_Path: Armature/Root/Hips/TabF1/TabF2
+    m_Weight: 0
+  - m_Path: Armature/Root/Hips/TabF1/TabF2/TabF3
+    m_Weight: 0
+  - m_Path: Armature/Root/Hips/UpperLeg.L
+    m_Weight: 0
+  - m_Path: Armature/Root/Hips/UpperLeg.L/LowerLeg.L
+    m_Weight: 0
+  - m_Path: Armature/Root/Hips/UpperLeg.L/LowerLeg.L/Foot.L
+    m_Weight: 0
+  - m_Path: Armature/Root/Hips/UpperLeg.L/LowerLeg.L/Foot.L/Toe.L
+    m_Weight: 0
+  - m_Path: Armature/Root/Hips/UpperLeg.R
+    m_Weight: 0
+  - m_Path: Armature/Root/Hips/UpperLeg.R/LowerLeg.R
+    m_Weight: 0
+  - m_Path: Armature/Root/Hips/UpperLeg.R/LowerLeg.R/Foot.R
+    m_Weight: 0
+  - m_Path: Armature/Root/Hips/UpperLeg.R/LowerLeg.R/Foot.R/Toe.R
+    m_Weight: 0
+  - m_Path: Hero_Mesh
+    m_Weight: 0
