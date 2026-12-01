@@ -1,0 +1,16 @@
+{
+ "sets": [
+  {
+   "name": "gen_leaves_rust",
+   "size": 1.0,
+   "alpha": true,
+   "tiling": false
+  },
+  {
+   "name": "gen_leaves_gold",
+   "size": 1.0,
+   "alpha": true,
+   "tiling": false
+  }
+ ]
+}

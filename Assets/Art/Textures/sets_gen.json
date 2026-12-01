@@ -1,0 +1,58 @@
+{
+ "sets": [
+  {
+   "name": "gen_steel",
+   "size": 0.6,
+   "alpha": false,
+   "tiling": true
+  },
+  {
+   "name": "gen_darksteel",
+   "size": 0.6,
+   "alpha": false,
+   "tiling": true
+  },
+  {
+   "name": "gen_brass",
+   "size": 0.6,
+   "alpha": false,
+   "tiling": true
+  },
+  {
+   "name": "gen_mail",
+   "size": 0.11,
+   "alpha": false,
+   "tiling": true
+  },
+  {
+   "name": "gen_fur",
+   "size": 0.35,
+   "alpha": false,
+   "tiling": true
+  },
+  {
+   "name": "gen_coat_bay",
+   "size": 0.5,
+   "alpha": false,
+   "tiling": true
+  },
+  {
+   "name": "gen_coat_grey",
+   "size": 0.5,
+   "alpha": false,
+   "tiling": true
+  },
+  {
+   "name": "gen_hair_dark",
+   "size": 1.0,
+   "alpha": true,
+   "tiling": false
+  },
+  {
+   "name": "gen_grass",
+   "size": 1.0,
+   "alpha": false,
+   "tiling": false
+  }
+ ]
+}

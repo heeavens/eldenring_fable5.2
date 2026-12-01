@@ -1,0 +1,526 @@
+{
+ "sets": [
+  {
+   "name": "Barrel_01_explosive",
+   "size": 1.0,
+   "alpha": false,
+   "tiling": false
+  },
+  {
+   "name": "Chandelier_03",
+   "size": 1.0,
+   "alpha": false,
+   "tiling": false
+  },
+  {
+   "name": "GothicCabinet_01",
+   "size": 1.0,
+   "alpha": false,
+   "tiling": false
+  },
+  {
+   "name": "Lantern_01_brass",
+   "size": 1.0,
+   "alpha": false,
+   "tiling": false
+  },
+  {
+   "name": "WoodenChair_01",
+   "size": 1.0,
+   "alpha": false,
+   "tiling": false
+  },
+  {
+   "name": "WoodenTable_01",
+   "size": 1.0,
+   "alpha": false,
+   "tiling": false
+  },
+  {
+   "name": "aerial_grass_rock",
+   "size": 15.0,
+   "alpha": false,
+   "tiling": true
+  },
+  {
+   "name": "antique_estoc",
+   "size": 1.0,
+   "alpha": false,
+   "tiling": false
+  },
+  {
+   "name": "bark_willow",
+   "size": 1.0,
+   "alpha": false,
+   "tiling": true
+  },
+  {
+   "name": "boulder_01",
+   "size": 1.0,
+   "alpha": false,
+   "tiling": false
+  },
+  {
+   "name": "brass_candleholders_01",
+   "size": 1.0,
+   "alpha": false,
+   "tiling": false
+  },
+  {
+   "name": "brass_candleholders_02",
+   "size": 1.0,
+   "alpha": false,
+   "tiling": false
+  },
+  {
+   "name": "brass_candleholders_03",
+   "size": 1.0,
+   "alpha": false,
+   "tiling": false
+  },
+  {
+   "name": "brass_candleholders_candles",
+   "size": 1.0,
+   "alpha": false,
+   "tiling": false
+  },
+  {
+   "name": "brass_candleholders_flame",
+   "size": 1.0,
+   "alpha": false,
+   "tiling": false
+  },
+  {
+   "name": "brass_goblet_01",
+   "size": 1.0,
+   "alpha": false,
+   "tiling": false
+  },
+  {
+   "name": "brass_goblet_02",
+   "size": 1.0,
+   "alpha": false,
+   "tiling": false
+  },
+  {
+   "name": "brass_goblet_03",
+   "size": 1.0,
+   "alpha": false,
+   "tiling": false
+  },
+  {
+   "name": "brown_leather",
+   "size": 0.4,
+   "alpha": false,
+   "tiling": true
+  },
+  {
+   "name": "castle_wall_slates",
+   "size": 2.5,
+   "alpha": false,
+   "tiling": true
+  },
+  {
+   "name": "ceramic_vase_01",
+   "size": 1.0,
+   "alpha": false,
+   "tiling": false
+  },
+  {
+   "name": "cobblestone_floor_08",
+   "size": 2.0,
+   "alpha": false,
+   "tiling": true
+  },
+  {
+   "name": "dark_wooden_planks",
+   "size": 2.0,
+   "alpha": false,
+   "tiling": true
+  },
+  {
+   "name": "dead_tree_trunk",
+   "size": 1.0,
+   "alpha": false,
+   "tiling": false
+  },
+  {
+   "name": "dry_branches_medium_01",
+   "size": 1.0,
+   "alpha": false,
+   "tiling": false
+  },
+  {
+   "name": "fern_02",
+   "size": 1.0,
+   "alpha": false,
+   "tiling": false
+  },
+  {
+   "name": "forest_leaves_02",
+   "size": 3.001,
+   "alpha": false,
+   "tiling": true
+  },
+  {
+   "name": "forrest_ground_01",
+   "size": 2.0,
+   "alpha": false,
+   "tiling": true
+  },
+  {
+   "name": "gothic_statue",
+   "size": 1.0,
+   "alpha": false,
+   "tiling": false
+  },
+  {
+   "name": "hessian_230",
+   "size": 0.269,
+   "alpha": false,
+   "tiling": true
+  },
+  {
+   "name": "island_tree_02_leaves",
+   "size": 1.0,
+   "alpha": true,
+   "tiling": false
+  },
+  {
+   "name": "jacaranda_tree_leaves",
+   "size": 1.0,
+   "alpha": true,
+   "tiling": false
+  },
+  {
+   "name": "jug_01",
+   "size": 1.0,
+   "alpha": false,
+   "tiling": false
+  },
+  {
+   "name": "kite_shield_body",
+   "size": 1.0,
+   "alpha": false,
+   "tiling": false
+  },
+  {
+   "name": "kite_shield_clamps_trim",
+   "size": 1.0,
+   "alpha": false,
+   "tiling": false
+  },
+  {
+   "name": "lantern_chandelier_01",
+   "size": 1.0,
+   "alpha": false,
+   "tiling": false
+  },
+  {
+   "name": "lantern_chandelier_01_glass",
+   "size": 1.0,
+   "alpha": true,
+   "tiling": false
+  },
+  {
+   "name": "large_castle_door",
+   "size": 1.0,
+   "alpha": false,
+   "tiling": false
+  },
+  {
+   "name": "large_iron_gate",
+   "size": 1.0,
+   "alpha": false,
+   "tiling": false
+  },
+  {
+   "name": "leather_red_02",
+   "size": 0.6,
+   "alpha": false,
+   "tiling": true
+  },
+  {
+   "name": "lichen_rock",
+   "size": 2.0,
+   "alpha": false,
+   "tiling": true
+  },
+  {
+   "name": "marble_bust_01",
+   "size": 1.0,
+   "alpha": false,
+   "tiling": false
+  },
+  {
+   "name": "medieval_blocks_03",
+   "size": 2.0,
+   "alpha": false,
+   "tiling": true
+  },
+  {
+   "name": "medieval_wood",
+   "size": 2.0,
+   "alpha": false,
+   "tiling": true
+  },
+  {
+   "name": "metal_plate_02",
+   "size": 2.0,
+   "alpha": false,
+   "tiling": true
+  },
+  {
+   "name": "monastery_stone_floor",
+   "size": 1.8,
+   "alpha": false,
+   "tiling": true
+  },
+  {
+   "name": "mossy_cobblestone",
+   "size": 2.0,
+   "alpha": false,
+   "tiling": true
+  },
+  {
+   "name": "mossy_rock",
+   "size": 3.0,
+   "alpha": false,
+   "tiling": true
+  },
+  {
+   "name": "mountainside",
+   "size": 1.0,
+   "alpha": false,
+   "tiling": false
+  },
+  {
+   "name": "mud_forest",
+   "size": 2.35,
+   "alpha": false,
+   "tiling": true
+  },
+  {
+   "name": "namaqualand_boulder_03",
+   "size": 1.0,
+   "alpha": false,
+   "tiling": false
+  },
+  {
+   "name": "namaqualand_boulder_04",
+   "size": 1.0,
+   "alpha": false,
+   "tiling": false
+  },
+  {
+   "name": "namaqualand_cliff_01",
+   "size": 1.0,
+   "alpha": false,
+   "tiling": false
+  },
+  {
+   "name": "nettle_plant",
+   "size": 1.0,
+   "alpha": false,
+   "tiling": false
+  },
+  {
+   "name": "pine_bark",
+   "size": 2.0,
+   "alpha": false,
+   "tiling": true
+  },
+  {
+   "name": "poly_wool_herringbone",
+   "size": 0.27,
+   "alpha": false,
+   "tiling": true
+  },
+  {
+   "name": "rock_face",
+   "size": 2.38,
+   "alpha": false,
+   "tiling": true
+  },
+  {
+   "name": "rock_face_01",
+   "size": 1.0,
+   "alpha": false,
+   "tiling": false
+  },
+  {
+   "name": "rock_face_02",
+   "size": 1.0,
+   "alpha": false,
+   "tiling": false
+  },
+  {
+   "name": "rock_moss_set_01",
+   "size": 1.0,
+   "alpha": false,
+   "tiling": false
+  },
+  {
+   "name": "rock_moss_set_02",
+   "size": 1.0,
+   "alpha": false,
+   "tiling": false
+  },
+  {
+   "name": "rock_wall_08",
+   "size": 1.8,
+   "alpha": false,
+   "tiling": true
+  },
+  {
+   "name": "rocky_trail",
+   "size": 2.0,
+   "alpha": false,
+   "tiling": true
+  },
+  {
+   "name": "roof_slates_03",
+   "size": 3.0,
+   "alpha": false,
+   "tiling": true
+  },
+  {
+   "name": "rough_linen",
+   "size": 0.271,
+   "alpha": false,
+   "tiling": true
+  },
+  {
+   "name": "shrub_03",
+   "size": 1.0,
+   "alpha": false,
+   "tiling": false
+  },
+  {
+   "name": "shrub_04",
+   "size": 1.0,
+   "alpha": false,
+   "tiling": false
+  },
+  {
+   "name": "sparse_grass",
+   "size": 2.0,
+   "alpha": false,
+   "tiling": true
+  },
+  {
+   "name": "stone_brick_wall_001",
+   "size": 2.5,
+   "alpha": false,
+   "tiling": true
+  },
+  {
+   "name": "stone_fire_pit",
+   "size": 1.0,
+   "alpha": false,
+   "tiling": false
+  },
+  {
+   "name": "stone_tiles",
+   "size": 3.17,
+   "alpha": false,
+   "tiling": true
+  },
+  {
+   "name": "treasure_chest",
+   "size": 1.0,
+   "alpha": false,
+   "tiling": false
+  },
+  {
+   "name": "tree_small_02_leaves",
+   "size": 1.0,
+   "alpha": true,
+   "tiling": false
+  },
+  {
+   "name": "tree_stump_01",
+   "size": 1.0,
+   "alpha": false,
+   "tiling": false
+  },
+  {
+   "name": "velour_velvet",
+   "size": 0.284,
+   "alpha": false,
+   "tiling": true
+  },
+  {
+   "name": "weathered_brown_planks",
+   "size": 1.8,
+   "alpha": false,
+   "tiling": true
+  },
+  {
+   "name": "weed_plant_02",
+   "size": 1.0,
+   "alpha": false,
+   "tiling": false
+  },
+  {
+   "name": "wine_barrel_01",
+   "size": 1.0,
+   "alpha": false,
+   "tiling": false
+  },
+  {
+   "name": "wood_planks_dirt",
+   "size": 2.0,
+   "alpha": false,
+   "tiling": true
+  },
+  {
+   "name": "wooden_bucket_01",
+   "size": 1.0,
+   "alpha": false,
+   "tiling": false
+  },
+  {
+   "name": "wooden_candlestick",
+   "size": 1.0,
+   "alpha": false,
+   "tiling": false
+  },
+  {
+   "name": "wooden_crate_01",
+   "size": 1.0,
+   "alpha": false,
+   "tiling": false
+  },
+  {
+   "name": "wooden_crate_02",
+   "size": 1.0,
+   "alpha": false,
+   "tiling": false
+  },
+  {
+   "name": "wooden_lantern_01",
+   "size": 1.0,
+   "alpha": false,
+   "tiling": false
+  },
+  {
+   "name": "wooden_lantern_01_glass",
+   "size": 1.0,
+   "alpha": false,
+   "tiling": false
+  },
+  {
+   "name": "wooden_stool_01",
+   "size": 1.0,
+   "alpha": false,
+   "tiling": false
+  },
+  {
+   "name": "wooden_table_02",
+   "size": 1.0,
+   "alpha": false,
+   "tiling": false
+  }
+ ]
+}
