@@ -1,0 +1,340 @@
+{
+ "clips": [
+  {
+   "name": "Walk_F",
+   "length": 0.9666666666666667,
+   "loop": true,
+   "speed": 1.3
+  },
+  {
+   "name": "Jog_F",
+   "length": 0.7,
+   "loop": true,
+   "speed": 3.7
+  },
+  {
+   "name": "Sprint_F",
+   "length": 0.5333333333333333,
+   "loop": true,
+   "speed": 6.2
+  },
+  {
+   "name": "Walk_B",
+   "length": 0.9,
+   "loop": true,
+   "speed": 1.2
+  },
+  {
+   "name": "Crouch_Walk",
+   "length": 1.0,
+   "loop": true,
+   "speed": 1.25
+  },
+  {
+   "name": "Strafe_F",
+   "length": 0.6333333333333333,
+   "loop": true,
+   "speed": 3.1
+  },
+  {
+   "name": "Strafe_FR",
+   "length": 0.6333333333333333,
+   "loop": true,
+   "speed": 3.1
+  },
+  {
+   "name": "Strafe_R",
+   "length": 0.6333333333333333,
+   "loop": true,
+   "speed": 3.1
+  },
+  {
+   "name": "Strafe_BR",
+   "length": 0.6333333333333333,
+   "loop": true,
+   "speed": 3.1
+  },
+  {
+   "name": "Strafe_B",
+   "length": 0.6333333333333333,
+   "loop": true,
+   "speed": 3.1
+  },
+  {
+   "name": "Strafe_BL",
+   "length": 0.6333333333333333,
+   "loop": true,
+   "speed": 3.1
+  },
+  {
+   "name": "Strafe_L",
+   "length": 0.6333333333333333,
+   "loop": true,
+   "speed": 3.1
+  },
+  {
+   "name": "Strafe_FL",
+   "length": 0.6333333333333333,
+   "loop": true,
+   "speed": 3.1
+  },
+  {
+   "name": "Boss_Walk",
+   "length": 1.3,
+   "loop": true,
+   "speed": 1.25
+  },
+  {
+   "name": "Idle",
+   "length": 3.0,
+   "loop": true
+  },
+  {
+   "name": "Crouch_Idle",
+   "length": 3.0,
+   "loop": true
+  },
+  {
+   "name": "Boss_Idle",
+   "length": 4.0,
+   "loop": true
+  },
+  {
+   "name": "Ride_Idle",
+   "length": 2.0,
+   "loop": true
+  },
+  {
+   "name": "Attack_L1",
+   "length": 1.0666666666666667,
+   "loop": false,
+   "hit": [
+    0.3333333333333333,
+    0.5
+   ],
+   "move": 0.45
+  },
+  {
+   "name": "Attack_L2",
+   "length": 1.0666666666666667,
+   "loop": false,
+   "hit": [
+    0.3,
+    0.4666666666666667
+   ],
+   "move": 0.4
+  },
+  {
+   "name": "Attack_L3",
+   "length": 1.3333333333333333,
+   "loop": false,
+   "hit": [
+    0.4666666666666667,
+    0.6333333333333333
+   ],
+   "move": 0.65
+  },
+  {
+   "name": "Attack_Heavy",
+   "length": 1.8,
+   "loop": false,
+   "hit": [
+    0.8,
+    1.0
+   ],
+   "move": 0.95
+  },
+  {
+   "name": "Attack_Run",
+   "length": 1.1333333333333333,
+   "loop": false,
+   "hit": [
+    0.3,
+    0.4666666666666667
+   ],
+   "move": 1.3
+  },
+  {
+   "name": "Block_Idle",
+   "length": 2.0,
+   "loop": true
+  },
+  {
+   "name": "Block_Hit",
+   "length": 0.5333333333333333,
+   "loop": false,
+   "move": -0.25
+  },
+  {
+   "name": "Parry",
+   "length": 0.8,
+   "loop": false,
+   "parry": [
+    0.1,
+    0.3
+   ]
+  },
+  {
+   "name": "Hit_React",
+   "length": 0.6,
+   "loop": false,
+   "move": -0.18
+  },
+  {
+   "name": "Stagger",
+   "length": 1.6666666666666667,
+   "loop": false,
+   "move": -0.7
+  },
+  {
+   "name": "Death",
+   "length": 2.2,
+   "loop": false
+  },
+  {
+   "name": "Roll",
+   "length": 0.8,
+   "loop": false,
+   "move": 3.3,
+   "iframes": [
+    0.06666666666666667,
+    0.5
+   ]
+  },
+  {
+   "name": "Backstep",
+   "length": 0.5333333333333333,
+   "loop": false,
+   "move": -1.7,
+   "iframes": [
+    0.03333333333333333,
+    0.26666666666666666
+   ]
+  },
+  {
+   "name": "Drink",
+   "length": 1.6,
+   "loop": false
+  },
+  {
+   "name": "Kneel_Down",
+   "length": 1.0,
+   "loop": false
+  },
+  {
+   "name": "Kneel_Idle",
+   "length": 3.0,
+   "loop": true
+  },
+  {
+   "name": "Kneel_Up",
+   "length": 0.9333333333333333,
+   "loop": false
+  },
+  {
+   "name": "Ride_Attack_R",
+   "length": 1.0,
+   "loop": false,
+   "hit": [
+    0.3333333333333333,
+    0.5
+   ]
+  },
+  {
+   "name": "Ride_Attack_L",
+   "length": 1.0666666666666667,
+   "loop": false,
+   "hit": [
+    0.36666666666666664,
+    0.5333333333333333
+   ]
+  },
+  {
+   "name": "Mount",
+   "length": 0.9,
+   "loop": false
+  },
+  {
+   "name": "Dismount",
+   "length": 0.9,
+   "loop": false
+  },
+  {
+   "name": "Boss_Sweep_R",
+   "length": 1.8,
+   "loop": false,
+   "hit": [
+    0.7,
+    0.9333333333333333
+   ],
+   "move": 0.9
+  },
+  {
+   "name": "Boss_Sweep_L",
+   "length": 1.6666666666666667,
+   "loop": false,
+   "hit": [
+    0.6,
+    0.8333333333333334
+   ],
+   "move": 0.8
+  },
+  {
+   "name": "Boss_Overhead",
+   "length": 2.0,
+   "loop": false,
+   "hit": [
+    0.9,
+    1.0666666666666667
+   ],
+   "move": 0.8
+  },
+  {
+   "name": "Boss_Thrust",
+   "length": 1.6666666666666667,
+   "loop": false,
+   "hit": [
+    0.6666666666666666,
+    0.8666666666666667
+   ],
+   "move": 1.3
+  },
+  {
+   "name": "Boss_Leap",
+   "length": 2.3333333333333335,
+   "loop": false,
+   "hit": [
+    1.2,
+    1.3666666666666667
+   ],
+   "move": 3.2,
+   "aoe": true
+  },
+  {
+   "name": "Boss_Roar",
+   "length": 2.6666666666666665,
+   "loop": false
+  },
+  {
+   "name": "Boss_Kneel",
+   "length": 3.0,
+   "loop": true
+  },
+  {
+   "name": "Boss_Rise",
+   "length": 2.8,
+   "loop": false
+  },
+  {
+   "name": "Boss_Stagger",
+   "length": 2.3333333333333335,
+   "loop": false,
+   "move": -0.5
+  },
+  {
+   "name": "Boss_Death",
+   "length": 3.3333333333333335,
+   "loop": false
+  }
+ ]
+}

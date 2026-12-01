@@ -1,0 +1,34 @@
+{
+ "clips": [
+  {
+   "name": "Horse_Idle",
+   "length": 8.0,
+   "loop": true,
+   "speed": 0.0
+  },
+  {
+   "name": "Horse_Walk",
+   "length": 1.1,
+   "loop": true,
+   "speed": 1.8
+  },
+  {
+   "name": "Horse_Trot",
+   "length": 0.7,
+   "loop": true,
+   "speed": 4.4
+  },
+  {
+   "name": "Horse_Canter",
+   "length": 0.5666666666666667,
+   "loop": true,
+   "speed": 7.6
+  },
+  {
+   "name": "Horse_Gallop",
+   "length": 0.4666666666666667,
+   "loop": true,
+   "speed": 12.2
+  }
+ ]
+}
