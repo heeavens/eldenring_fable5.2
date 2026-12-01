@@ -1,0 +1,36 @@
+# Unity generated folders
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emory[Cc]aptures/
+/[Rr]ecordings/
+
+# Debug screenshots taken through the editor tooling
+/Captures/
+
+# IDE and generated project files
+/.vs/
+/.vscode/
+/.idea/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+
+# Build outputs
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# Blender and Python leftovers
+*.blend1
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
